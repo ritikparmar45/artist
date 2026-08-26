@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+outputs/cache/
+*.log
+.DS_Store
+Thumbs.db
+
+# Do not publish supplied dataset (Assessment Constraint)
+Data set*/
+data/

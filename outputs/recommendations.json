@@ -1,0 +1,498 @@
+[
+  {
+    "brief_id": "BRIEF_01",
+    "title": "Cafe Live Acoustic Music",
+    "interpreted_intent": "Live acoustic music for cafe evening, low volume background vibe, budget 7k-9k.",
+    "explicit_constraints": [
+      "Category: Musician / Live Performance",
+      "Genre/Style: Acoustic (Hindi/English), non-intrusive volume",
+      "Timing: Friday evening, 7:00 PM to 10:00 PM (3 hours)",
+      "Budget: 7,000 INR to max 9,000 INR",
+      "Setup: Small footprint / compact setup (no large band setup due to lack of stage)"
+    ],
+    "assumptions": [
+      "Client wants polite background music that allows cafe patrons to converse comfortably.",
+      "Artist should provide their own instruments and minimal amp/mic setup if cafe system is inadequate."
+    ],
+    "contradictions": [
+      "Wants background music but also asks for a 'slightly lively bit later' which might exceed low-volume acoustic constraints."
+    ],
+    "unknowns": [
+      "PA system / sound equipment availability at venue (Rhea is checking but unconfirmed).",
+      "Exact cafe acoustic layout and noise level."
+    ],
+    "top_recommendations": [
+      {
+        "rank": 1,
+        "artist_id": "M03",
+        "artist_name": "Raghav Sen",
+        "category": "musician",
+        "score": 0.775,
+        "why_match": "Demonstrated 2 matching capabilities backed by 6 portfolio media evidence items (evidence strength score: 1.00).",
+        "matching_capabilities": [
+          "background_low_volume_acoustic"
+        ],
+        "supporting_evidence": [
+          {
+            "capability": "solo_acoustic_guitar_vocal",
+            "source_file": "M03_Raghav_Sen\\media\\alanajordan-letting-go-342368.mp3",
+            "media_type": "audio",
+            "location": "audio_track",
+            "observation": "Solo acoustic guitar ballad with male vocals.",
+            "evidence_strength": "strong"
+          },
+          {
+            "capability": "solo_acoustic_guitar_vocal",
+            "source_file": "M03_Raghav_Sen\\media\\folk_acoustic-summer-walk-152722.mp3",
+            "media_type": "audio",
+            "location": "audio_track",
+            "observation": "Solo acoustic guitar ballad with male vocals.",
+            "evidence_strength": "strong"
+          },
+          {
+            "capability": "solo_acoustic_guitar_vocal",
+            "source_file": "M03_Raghav_Sen\\media\\swantwirls-quotthe-shared-moonquot-french-male-vocals-ballad-slow-489373.mp3",
+            "media_type": "audio",
+            "location": "audio_track",
+            "observation": "Solo acoustic guitar ballad with male vocals.",
+            "evidence_strength": "strong"
+          },
+          {
+            "capability": "solo_acoustic_guitar_vocal",
+            "source_file": "M03_Raghav_Sen\\media\\alanajordan-letting-go-342368.mp3",
+            "media_type": "audio",
+            "location": "audio_track",
+            "observation": "Solo acoustic guitar ballad with male vocals.",
+            "evidence_strength": "strong"
+          },
+          {
+            "capability": "solo_acoustic_guitar_vocal",
+            "source_file": "M03_Raghav_Sen\\media\\folk_acoustic-summer-walk-152722.mp3",
+            "media_type": "audio",
+            "location": "audio_track",
+            "observation": "Solo acoustic guitar ballad with male vocals.",
+            "evidence_strength": "strong"
+          }
+        ],
+        "tradeoffs": [],
+        "assumptions": [],
+        "uncertainty": []
+      },
+      {
+        "rank": 2,
+        "artist_id": "M01",
+        "artist_name": "Meera Arjun",
+        "category": "musician",
+        "score": 0.602,
+        "why_match": "Demonstrated 1 matching capabilities backed by 1 portfolio media evidence items (evidence strength score: 1.00).",
+        "matching_capabilities": [
+          "background_low_volume_acoustic"
+        ],
+        "supporting_evidence": [
+          {
+            "capability": "low_volume_background_music",
+            "source_file": "M01_Meera_Arjun\\media\\MA_cafe_demo_take1.wav",
+            "media_type": "audio",
+            "location": "full_track",
+            "observation": "Acoustic demo take with low volume acoustic energy (29.4s).",
+            "evidence_strength": "strong"
+          }
+        ],
+        "tradeoffs": [],
+        "assumptions": [
+          "Assumes duo setup can fit into small cafe space without formal stage."
+        ],
+        "uncertainty": []
+      }
+    ],
+    "refinement_questions": [
+      {
+        "question": "Will the cafe sound system be available for the artist, or must the artist bring a complete standalone PA system?",
+        "why_it_matters": "If a standalone PA system is required, duo acts with self-contained equipment move up in reliability.",
+        "possible_answer_changes": "Cafe has no usable PA sound equipment.",
+        "expected_ranking_impact": "Artists with verified compact PA setup evidence will maintain rank #1, while acts requiring venue PA will drop."
+      },
+      {
+        "question": "Is a dedicated 45-minute headline performance set required, or is 3 hours of ambient background music the priority?",
+        "why_it_matters": "A headline performance requires higher energy and stage presence compared to low-volume background lounge acoustic.",
+        "possible_answer_changes": "Event requires a headline feature set.",
+        "expected_ranking_impact": "Acts with demonstrated high-energy medley/headline set evidence move upward into top rank."
+      }
+    ]
+  },
+  {
+    "brief_id": "BRIEF_02",
+    "title": "Skincare Product Launch Photography",
+    "interpreted_intent": "Skincare product launch photography (4 products), clean/premium aesthetic, 12 final images, 2-day turnaround, budget ~18k.",
+    "explicit_constraints": [
+      "Category: Photographer",
+      "Subject: 4 skincare products (bottles/jars by themselves, potential hand shot)",
+      "Aesthetic: Clean / premium look (avoid clinical/hospital or super white)",
+      "Deliverables: ~12 final retouched images (square 1:1 and vertical 4:5/9:16 crops for website + Insta)",
+      "Turnaround: Express selects within 2 days due to moved-forward launch",
+      "Budget: ~18,000 INR including basic retouching",
+      "Location: Gurgaon preferred, Delhi acceptable"
+    ],
+    "assumptions": [
+      "Photographer must handle basic tabletop lighting and minimal props setup themselves since hirer has no studio.",
+      "No live model shoot required for initial contract since model is unlocked."
+    ],
+    "contradictions": [
+      "Wants premium launch photography with express 2-day turnaround, but has no studio or photographer props pre-arranged."
+    ],
+    "unknowns": [
+      "Marketing confirmation on commercial usage rights limits.",
+      "Exact props and backdrop styling approval."
+    ],
+    "top_recommendations": [
+      {
+        "rank": 1,
+        "artist_id": "P02",
+        "artist_name": "Kabir Mehta",
+        "category": "photographer",
+        "score": 0.791,
+        "why_match": "Demonstrated 2 matching capabilities backed by 8 portfolio media evidence items (evidence strength score: 0.94).",
+        "matching_capabilities": [
+          "commercial_retouching (supported by dimension)",
+          "product_skincare_photography"
+        ],
+        "supporting_evidence": [
+          {
+            "capability": "product_skincare_commercial_photography",
+            "source_file": "P02_Kabir_Mehta\\media\\581888523_18149152837419095_6510529012749050816_n.jpg",
+            "media_type": "image",
+            "location": "P02_Kabir_Mehta\\media\\581888523_18149152837419095_6510529012749050816_n.jpg",
+            "observation": "Clean studio product/commercial photo: Image dimensions: 1440x1800 pixels (square (1:1 approx)). Balanced natural / studio lighting. Complex visual scene with varied color distribution (event/lifestyle/outdoor scene).",
+            "evidence_strength": "strong"
+          },
+          {
+            "capability": "product_skincare_commercial_photography",
+            "source_file": "P02_Kabir_Mehta\\media\\584395302_18193975549332430_7589282168204267782_n.jpg",
+            "media_type": "image",
+            "location": "P02_Kabir_Mehta\\media\\584395302_18193975549332430_7589282168204267782_n.jpg",
+            "observation": "Clean studio product/commercial photo: Image dimensions: 720x960 pixels (square (1:1 approx)). High brightness lighting, clean bright background. Complex visual scene with varied color distribution (event/lifestyle/outdoor scene).",
+            "evidence_strength": "strong"
+          },
+          {
+            "capability": "product_skincare_commercial_photography",
+            "source_file": "P02_Kabir_Mehta\\media\\589130604_18193975528332430_8271070466375639613_n.jpg",
+            "media_type": "image",
+            "location": "P02_Kabir_Mehta\\media\\589130604_18193975528332430_8271070466375639613_n.jpg",
+            "observation": "Clean studio product/commercial photo: Image dimensions: 1440x1920 pixels (square (1:1 approx)). High brightness lighting, clean bright background. Complex visual scene with varied color distribution (event/lifestyle/outdoor scene).",
+            "evidence_strength": "strong"
+          },
+          {
+            "capability": "product_skincare_commercial_photography",
+            "source_file": "P02_Kabir_Mehta\\media\\609878058_18084106841154787_5898780034346918704_n.webp",
+            "media_type": "image",
+            "location": "P02_Kabir_Mehta\\media\\609878058_18084106841154787_5898780034346918704_n.webp",
+            "observation": "Clean studio product/commercial photo: Image dimensions: 720x960 pixels (square (1:1 approx)). Balanced natural / studio lighting. Warm color temperature palette.",
+            "evidence_strength": "strong"
+          },
+          {
+            "capability": "product_skincare_commercial_photography",
+            "source_file": "P02_Kabir_Mehta\\media\\610850380_18084106811154787_2749123973287611292_n.webp",
+            "media_type": "image",
+            "location": "P02_Kabir_Mehta\\media\\610850380_18084106811154787_2749123973287611292_n.webp",
+            "observation": "Clean studio product/commercial photo: Image dimensions: 1440x1920 pixels (square (1:1 approx)). Balanced natural / studio lighting. Warm color temperature palette.",
+            "evidence_strength": "strong"
+          }
+        ],
+        "tradeoffs": [],
+        "assumptions": [],
+        "uncertainty": [
+          "No large corporate off-site event coverage evidence; portfolio focuses on studio product and fashion."
+        ]
+      },
+      {
+        "rank": 2,
+        "artist_id": "P04",
+        "artist_name": "Drift",
+        "category": "photographer",
+        "score": 0.165,
+        "why_match": "Demonstrated 0 matching capabilities backed by 0 portfolio media evidence items (evidence strength score: 0.30).",
+        "matching_capabilities": [],
+        "supporting_evidence": [],
+        "tradeoffs": [],
+        "assumptions": [],
+        "uncertainty": []
+      }
+    ],
+    "refinement_questions": [
+      {
+        "question": "Are props and backdrop materials provided by your team, or does the photographer need to supply a complete tabletop setup?",
+        "why_it_matters": "Determines whether studio photography equipment and prop styling capabilities are required.",
+        "possible_answer_changes": "Photographer must supply backdrops and props.",
+        "expected_ranking_impact": "Photographers with demonstrated studio product and prop styling evidence move to top rank."
+      },
+      {
+        "question": "Are commercial usage rights required beyond website and social media (e.g. print packaging or paid digital ad campaigns)?",
+        "why_it_matters": "Expanded commercial licensing affects quote feasibility within the 18k budget.",
+        "possible_answer_changes": "Full paid digital ad rights required.",
+        "expected_ranking_impact": "Commercial studio specialists move upward due to standard licensing compliance."
+      }
+    ]
+  },
+  {
+    "brief_id": "BRIEF_03",
+    "title": "Food Pop-up Vertical Reel Editing",
+    "interpreted_intent": "Short-form vertical reel (30 sec, 9:16) from 70 phone clips of weekend food pop-up, energetic/clean editing with captions, budget 8-10k.",
+    "explicit_constraints": [
+      "Category: Video Editor",
+      "Format: 9:16 Vertical Reel, ~30 seconds duration",
+      "Raw Footage: ~70 raw phone clips (kitchen prep, food close-ups, crowd, customer reactions)",
+      "Editing Style: Story-driven narrative, energetic yet clean, no crazy transitions",
+      "Subtitles: Captions required wherever people speak",
+      "Deadline: First cut by Friday evening",
+      "Budget: 8,000 INR - 10,000 INR"
+    ],
+    "assumptions": [
+      "Editor must curate and weed out low-quality/useless raw phone clips autonomously.",
+      "Editor should select royalty-free music if background venue song cannot be licensed."
+    ],
+    "contradictions": [
+      "Hirer provided event background song but admits copyright for Instagram usage is uncertain."
+    ],
+    "unknowns": [
+      "Copyright permission for the background song playing at the event.",
+      "Quality and resolution of the 70 raw phone video clips."
+    ],
+    "top_recommendations": [
+      {
+        "rank": 1,
+        "artist_id": "V01",
+        "artist_name": "Nisha Kapoor",
+        "category": "video_editor",
+        "score": 0.713,
+        "why_match": "Demonstrated 2 matching capabilities backed by 7 portfolio media evidence items (evidence strength score: 0.94).",
+        "matching_capabilities": [
+          "vertical_reel_editing_9_16",
+          "food_culinary_video (supported by dimension)"
+        ],
+        "supporting_evidence": [
+          {
+            "capability": "short_form_reels_9_16",
+            "source_file": "V01_Nisha_Kapoor\\media\\Video-11391.mp4",
+            "media_type": "video",
+            "location": "vertical 9:16 (35.6s)",
+            "observation": "Fast-paced vertical social reel: Video resolution: 720x1280 pixels (vertical (9:16 social reel format)), duration: 35.6s. Pacing & Motion: fast-paced (high visual motion / quick cuts). Optimized vertical 9:16 layout suitable for mobile reels and social content.",
+            "evidence_strength": "strong"
+          },
+          {
+            "capability": "short_form_reels_9_16",
+            "source_file": "V01_Nisha_Kapoor\\media\\Video-1382.mp4",
+            "media_type": "video",
+            "location": "vertical 9:16 (72.5s)",
+            "observation": "Fast-paced vertical social reel: Video resolution: 720x1280 pixels (vertical (9:16 social reel format)), duration: 72.5s. Pacing & Motion: fast-paced (high visual motion / quick cuts). Optimized vertical 9:16 layout suitable for mobile reels and social content.",
+            "evidence_strength": "strong"
+          },
+          {
+            "capability": "short_form_reels_9_16",
+            "source_file": "V01_Nisha_Kapoor\\media\\Video-42290.mp4",
+            "media_type": "video",
+            "location": "vertical 9:16 (45.8s)",
+            "observation": "Fast-paced vertical social reel: Video resolution: 720x1280 pixels (vertical (9:16 social reel format)), duration: 45.8s. Pacing & Motion: fast-paced (high visual motion / quick cuts). Optimized vertical 9:16 layout suitable for mobile reels and social content.",
+            "evidence_strength": "strong"
+          },
+          {
+            "capability": "short_form_reels_9_16",
+            "source_file": "V01_Nisha_Kapoor\\media\\Video-43513.mp4",
+            "media_type": "video",
+            "location": "vertical 9:16 (13.3s)",
+            "observation": "Fast-paced vertical social reel: Video resolution: 720x1280 pixels (vertical (9:16 social reel format)), duration: 13.3s. Pacing & Motion: fast-paced (high visual motion / quick cuts). Optimized vertical 9:16 layout suitable for mobile reels and social content.",
+            "evidence_strength": "strong"
+          },
+          {
+            "capability": "short_form_reels_9_16",
+            "source_file": "V01_Nisha_Kapoor\\media\\Video-69962.mp4",
+            "media_type": "video",
+            "location": "vertical 9:16 (22.2s)",
+            "observation": "Fast-paced vertical social reel: Video resolution: 720x1280 pixels (vertical (9:16 social reel format)), duration: 22.2s. Pacing & Motion: fast-paced (high visual motion / quick cuts). Optimized vertical 9:16 layout suitable for mobile reels and social content.",
+            "evidence_strength": "strong"
+          }
+        ],
+        "tradeoffs": [],
+        "assumptions": [],
+        "uncertainty": [
+          "No long-form documentary corporate interview evidence."
+        ]
+      },
+      {
+        "rank": 2,
+        "artist_id": "V05",
+        "artist_name": "Roshan",
+        "category": "video_editor",
+        "score": 0.618,
+        "why_match": "Demonstrated 2 matching capabilities backed by 5 portfolio media evidence items (evidence strength score: 0.67).",
+        "matching_capabilities": [
+          "vertical_reel_editing_9_16",
+          "food_culinary_video (supported by dimension)"
+        ],
+        "supporting_evidence": [
+          {
+            "capability": "short_form_reels_9_16",
+            "source_file": "VO5_Roshan\\media\\4320_Samsung_Event_Videography.mp4",
+            "media_type": "video",
+            "location": "video (75.0s)",
+            "observation": "Short-form video edit: Video resolution: 360x640 pixels (vertical (9:16 social reel format)), duration: 75.0s. Pacing & Motion: fast-paced (high visual motion / quick cuts). Optimized vertical 9:16 layout suitable for mobile reels and social content.",
+            "evidence_strength": "moderate"
+          },
+          {
+            "capability": "short_form_reels_9_16",
+            "source_file": "VO5_Roshan\\media\\4322_Music_Video.mov",
+            "media_type": "video",
+            "location": "video (33.3s)",
+            "observation": "Short-form video edit: Video resolution: 1080x1920 pixels (vertical (9:16 social reel format)), duration: 33.3s. Pacing & Motion: moderate pacing (balanced cuts). Optimized vertical 9:16 layout suitable for mobile reels and social content.",
+            "evidence_strength": "moderate"
+          },
+          {
+            "capability": "short_form_reels_9_16",
+            "source_file": "VO5_Roshan\\media\\4323_Cafe_videography.mov",
+            "media_type": "video",
+            "location": "video (33.4s)",
+            "observation": "Short-form video edit: Video resolution: 360x640 pixels (vertical (9:16 social reel format)), duration: 33.4s. Pacing & Motion: fast-paced (high visual motion / quick cuts). Optimized vertical 9:16 layout suitable for mobile reels and social content.",
+            "evidence_strength": "moderate"
+          },
+          {
+            "capability": "short_form_reels_9_16",
+            "source_file": "VO5_Roshan\\media\\4345_BTS_MODI_JI.mp4",
+            "media_type": "video",
+            "location": "video (26.4s)",
+            "observation": "Short-form video edit: Video resolution: 540x960 pixels (vertical (9:16 social reel format)), duration: 26.4s. Pacing & Motion: fast-paced (high visual motion / quick cuts). Optimized vertical 9:16 layout suitable for mobile reels and social content.",
+            "evidence_strength": "moderate"
+          },
+          {
+            "capability": "short_form_reels_9_16",
+            "source_file": "VO5_Roshan\\media\\_Music_Events.mp4",
+            "media_type": "video",
+            "location": "video (69.0s)",
+            "observation": "Short-form video edit: Video resolution: 360x640 pixels (vertical (9:16 social reel format)), duration: 69.0s. Pacing & Motion: fast-paced (high visual motion / quick cuts). Optimized vertical 9:16 layout suitable for mobile reels and social content.",
+            "evidence_strength": "moderate"
+          }
+        ],
+        "tradeoffs": [],
+        "assumptions": [],
+        "uncertainty": []
+      }
+    ],
+    "refinement_questions": [
+      {
+        "question": "Does the client hold copyright usage rights for the background venue song, or should the editor select royalty-free music?",
+        "why_it_matters": "Using copyrighted music without licensing risks Instagram audio muting or copyright strikes.",
+        "possible_answer_changes": "Song cannot be licensed for social media.",
+        "expected_ranking_impact": "Editors with demonstrated sound design and royalty-free music curation experience rank higher."
+      },
+      {
+        "question": "Is a 15-second cutdown required as part of the initial delivery package alongside the 30-second main reel?",
+        "why_it_matters": "Scope expansion affects delivery timeline for Friday deadline.",
+        "possible_answer_changes": "15s cutdown needed by Friday.",
+        "expected_ranking_impact": "Fast short-form reel editors with high-throughput portfolio evidence gain preference."
+      }
+    ]
+  },
+  {
+    "brief_id": "BRIEF_04",
+    "title": "Corporate Leadership Off-site Photography",
+    "interpreted_intent": "Candid corporate event photography for leadership off-site (120 people), 4 Sept, South Delhi, LinkedIn same-day selects (8-10 pics).",
+    "explicit_constraints": [
+      "Category: Photographer",
+      "Event: Leadership off-site on 4 Sept, 10:00 AM - 3:00 PM (~120 people)",
+      "Style: Candid event coverage ('not stiff conference photos', interactions, team exercise reactions, 1 full-team photo)",
+      "Same-Day Deliverable: 8-10 curated photos by same evening for LinkedIn post",
+      "Location: South Delhi venue"
+    ],
+    "assumptions": [
+      "Photographer should use fast, quiet lenses for unobtrusive candid coverage during talks.",
+      "Same-day LinkedIn photos take priority over optional corporate headshots if time is constrained."
+    ],
+    "contradictions": [
+      "Requested 10-15 executive headshots squeezed into a 5-hour window that already requires non-stop candid coverage of 120 people."
+    ],
+    "unknowns": [
+      "Exact venue room lighting and flash permission rules.",
+      "Fixed budget amount (hirer requesting sensible options for procurement)."
+    ],
+    "top_recommendations": [
+      {
+        "rank": 1,
+        "artist_id": "P01",
+        "artist_name": "Aanya Rao",
+        "category": "photographer",
+        "score": 0.595,
+        "why_match": "Demonstrated 2 matching capabilities backed by 0 portfolio media evidence items (evidence strength score: 0.50).",
+        "matching_capabilities": [
+          "wedding_event (supported by dimension)",
+          "coworking_team (supported by dimension)"
+        ],
+        "supporting_evidence": [],
+        "tradeoffs": [],
+        "assumptions": [],
+        "uncertainty": [
+          "No studio product skincare evidence; portfolio focuses on events and cafe content."
+        ]
+      },
+      {
+        "rank": 2,
+        "artist_id": "P04",
+        "artist_name": "Drift",
+        "category": "photographer",
+        "score": 0.595,
+        "why_match": "Demonstrated 1 matching capabilities backed by 4 portfolio media evidence items (evidence strength score: 0.70).",
+        "matching_capabilities": [
+          "portrait_lifestyle_photography"
+        ],
+        "supporting_evidence": [
+          {
+            "capability": "portrait_nature_event_photography",
+            "source_file": "PO4_Drift\\media\\20250923T183847233ZUTCimage0.png",
+            "media_type": "image",
+            "location": "PO4_Drift\\media\\20250923T183847233ZUTCimage0.png",
+            "observation": "Portrait and lifestyle photo: Image dimensions: 637x800 pixels (square (1:1 approx)). Balanced natural / studio lighting. Cool color temperature palette.",
+            "evidence_strength": "moderate"
+          },
+          {
+            "capability": "portrait_nature_event_photography",
+            "source_file": "PO4_Drift\\media\\20250923T184357748ZUTCimage0.png",
+            "media_type": "image",
+            "location": "PO4_Drift\\media\\20250923T184357748ZUTCimage0.png",
+            "observation": "Portrait and lifestyle photo: Image dimensions: 800x638 pixels (horizontal (landscape orientation)). Balanced natural / studio lighting. Warm color temperature palette. Complex visual scene with varied color distribution (event/lifestyle/outdoor scene).",
+            "evidence_strength": "moderate"
+          },
+          {
+            "capability": "portrait_nature_event_photography",
+            "source_file": "PO4_Drift\\media\\20250924T064005020ZUTCimage0.png",
+            "media_type": "image",
+            "location": "PO4_Drift\\media\\20250924T064005020ZUTCimage0.png",
+            "observation": "Portrait and lifestyle photo: Image dimensions: 776x800 pixels (square (1:1 approx)). Balanced natural / studio lighting. Cool color temperature palette. Complex visual scene with varied color distribution (event/lifestyle/outdoor scene).",
+            "evidence_strength": "moderate"
+          },
+          {
+            "capability": "portrait_nature_event_photography",
+            "source_file": "PO4_Drift\\media\\20250925T125803554ZUTCimage0.png",
+            "media_type": "image",
+            "location": "PO4_Drift\\media\\20250925T125803554ZUTCimage0.png",
+            "observation": "Portrait and lifestyle photo: Image dimensions: 800x800 pixels (square (1:1 approx)). Balanced natural / studio lighting. Cool color temperature palette. Complex visual scene with varied color distribution (event/lifestyle/outdoor scene).",
+            "evidence_strength": "moderate"
+          }
+        ],
+        "tradeoffs": [],
+        "assumptions": [],
+        "uncertainty": []
+      }
+    ],
+    "refinement_questions": [
+      {
+        "question": "Is a dedicated mobile lighting/backdrop studio setup available on-site for executive team headshots?",
+        "why_it_matters": "10-15 executive headshots require dedicated studio lighting, whereas candid event photos require fast mobility.",
+        "possible_answer_changes": "Headshots are mandatory during the off-site.",
+        "expected_ranking_impact": "Photographers with dual portrait studio and event portfolio evidence move upward."
+      },
+      {
+        "question": "Is flash photography permitted inside the venue during conference presentations and leadership exercises?",
+        "why_it_matters": "Low-light indoor venues without flash require fast prime lenses and high-ISO sensor capability.",
+        "possible_answer_changes": "Flash is strictly prohibited inside session rooms.",
+        "expected_ranking_impact": "Photographers with low-light indoor event portfolio evidence move upward."
+      }
+    ]
+  }
+]

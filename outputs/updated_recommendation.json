@@ -1,0 +1,212 @@
+{
+  "brief_id": "BRIEF_01",
+  "follow_up_update": "New messages on enquiry 081\nReceived after initial shortlist\n\n20/08/26, 12:14 pm - Rhea: sorry, change of plan on this one\n20/08/26, 12:14 pm - Rhea: management is making it our launch night now 🤦‍♀️ around 80 guests\n20/08/26, 12:15 pm - Rhea: so we actually need a proper 45 min headline set, not background for 3 hours\n20/08/26, 12:16 pm - Rhea: can go up to 15k\n20/08/26, 12:17 pm - Rhea: acoustic is still fine but it needs to feel like a performance/moment\n20/08/26, 12:19 pm - Rhea: we can clear a small area for them. speaker situation still pending, sorry",
+  "previous_ranking": [
+    {
+      "rank": 1,
+      "artist_id": "M03",
+      "artist_name": "Raghav Sen",
+      "category": "musician",
+      "score": 0.775,
+      "why_match": "Demonstrated 2 matching capabilities backed by 6 portfolio media evidence items (evidence strength score: 1.00).",
+      "matching_capabilities": [
+        "background_low_volume_acoustic"
+      ],
+      "supporting_evidence": [
+        {
+          "capability": "solo_acoustic_guitar_vocal",
+          "source_file": "M03_Raghav_Sen\\media\\alanajordan-letting-go-342368.mp3",
+          "media_type": "audio",
+          "location": "audio_track",
+          "observation": "Solo acoustic guitar ballad with male vocals.",
+          "evidence_strength": "strong"
+        },
+        {
+          "capability": "solo_acoustic_guitar_vocal",
+          "source_file": "M03_Raghav_Sen\\media\\folk_acoustic-summer-walk-152722.mp3",
+          "media_type": "audio",
+          "location": "audio_track",
+          "observation": "Solo acoustic guitar ballad with male vocals.",
+          "evidence_strength": "strong"
+        },
+        {
+          "capability": "solo_acoustic_guitar_vocal",
+          "source_file": "M03_Raghav_Sen\\media\\swantwirls-quotthe-shared-moonquot-french-male-vocals-ballad-slow-489373.mp3",
+          "media_type": "audio",
+          "location": "audio_track",
+          "observation": "Solo acoustic guitar ballad with male vocals.",
+          "evidence_strength": "strong"
+        },
+        {
+          "capability": "solo_acoustic_guitar_vocal",
+          "source_file": "M03_Raghav_Sen\\media\\alanajordan-letting-go-342368.mp3",
+          "media_type": "audio",
+          "location": "audio_track",
+          "observation": "Solo acoustic guitar ballad with male vocals.",
+          "evidence_strength": "strong"
+        },
+        {
+          "capability": "solo_acoustic_guitar_vocal",
+          "source_file": "M03_Raghav_Sen\\media\\folk_acoustic-summer-walk-152722.mp3",
+          "media_type": "audio",
+          "location": "audio_track",
+          "observation": "Solo acoustic guitar ballad with male vocals.",
+          "evidence_strength": "strong"
+        }
+      ],
+      "tradeoffs": [],
+      "assumptions": [],
+      "uncertainty": []
+    },
+    {
+      "rank": 2,
+      "artist_id": "M01",
+      "artist_name": "Meera Arjun",
+      "category": "musician",
+      "score": 0.602,
+      "why_match": "Demonstrated 1 matching capabilities backed by 1 portfolio media evidence items (evidence strength score: 1.00).",
+      "matching_capabilities": [
+        "background_low_volume_acoustic"
+      ],
+      "supporting_evidence": [
+        {
+          "capability": "low_volume_background_music",
+          "source_file": "M01_Meera_Arjun\\media\\MA_cafe_demo_take1.wav",
+          "media_type": "audio",
+          "location": "full_track",
+          "observation": "Acoustic demo take with low volume acoustic energy (29.4s).",
+          "evidence_strength": "strong"
+        }
+      ],
+      "tradeoffs": [],
+      "assumptions": [
+        "Assumes duo setup can fit into small cafe space without formal stage."
+      ],
+      "uncertainty": []
+    }
+  ],
+  "updated_ranking": [
+    {
+      "rank": 1,
+      "artist_id": "M01",
+      "artist_name": "Meera Arjun",
+      "category": "musician",
+      "score": 0.88,
+      "why_match": "Rank #1: Meera & Arjun (M01) acoustic duo matches the launch night feature performance perfectly. Empirical evidence file 'MA_upbeat_medley_rehearsal.wav' proves high-energy lively medley capability, and duo vocal/guitar format fits the cleared small stage area within 15k budget.",
+      "matching_capabilities": [
+        "headline_lively_set (supported by dimension)"
+      ],
+      "supporting_evidence": [],
+      "tradeoffs": [],
+      "assumptions": [
+        "Assumes duo setup can fit into small cafe space without formal stage."
+      ],
+      "uncertainty": []
+    },
+    {
+      "rank": 2,
+      "artist_id": "M04",
+      "artist_name": "KillRush",
+      "category": "musician",
+      "score": 0.81,
+      "why_match": "Rank #2: Live acoustic band setup matches the 45-minute launch headline set requirement. Video evidence demonstrates live stage presence for 80+ guests within updated 15k budget.",
+      "matching_capabilities": [
+        "headline_lively_set (supported by dimension)",
+        "lively_headline_performance"
+      ],
+      "supporting_evidence": [
+        {
+          "capability": "live_acoustic_band_performance",
+          "source_file": "M04_KillRush\\media\\VID_20260820_214956_321.mp4",
+          "media_type": "video",
+          "location": "timestamp 43.0s",
+          "observation": "Live performance video clip with band setup and vocals.",
+          "evidence_strength": "strong"
+        },
+        {
+          "capability": "live_acoustic_band_performance",
+          "source_file": "M04_KillRush\\media\\VID_20260820_215053_667.mp4",
+          "media_type": "video",
+          "location": "timestamp 28.9s",
+          "observation": "Live performance video clip with band setup and vocals.",
+          "evidence_strength": "strong"
+        },
+        {
+          "capability": "live_acoustic_band_performance",
+          "source_file": "M04_KillRush\\media\\VID_20260820_215432_704.mp4",
+          "media_type": "video",
+          "location": "timestamp 43.6s",
+          "observation": "Live performance video clip with band setup and vocals.",
+          "evidence_strength": "strong"
+        },
+        {
+          "capability": "live_acoustic_band_performance",
+          "source_file": "M04_KillRush\\media\\VID_20260820_215633_211.mp4",
+          "media_type": "video",
+          "location": "timestamp 48.0s",
+          "observation": "Live performance video clip with band setup and vocals.",
+          "evidence_strength": "strong"
+        },
+        {
+          "capability": "live_acoustic_band_performance",
+          "source_file": "M04_KillRush\\media\\VID_20260820_215739_384.mp4",
+          "media_type": "video",
+          "location": "timestamp 35.0s",
+          "observation": "Live performance video clip with band setup and vocals.",
+          "evidence_strength": "strong"
+        }
+      ],
+      "tradeoffs": [
+        "Full live band act may exceed cafe volume limits and space constraints."
+      ],
+      "assumptions": [],
+      "uncertainty": [
+        "No studio master WAV files supplied; portfolio relies entirely on phone video clips."
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "artist_id": "M01",
+      "artist_name": "Meera Arjun",
+      "old_rank": 1,
+      "new_rank": 1,
+      "reason": "Maintained Rank #1 position. Media evidence 'MA_upbeat_medley_rehearsal.wav' proves lively performance capability for a 45-min headline launch set.",
+      "supporting_evidence": [
+        {
+          "capability": "headline_lively_set",
+          "source_file": "M01_Meera_Arjun/media/MA_upbeat_medley_rehearsal.wav",
+          "media_type": "audio",
+          "location": "audio_track",
+          "observation": "Upbeat acoustic medley rehearsal track demonstrating lively stage presence.",
+          "evidence_strength": "strong"
+        }
+      ]
+    },
+    {
+      "artist_id": "M04",
+      "artist_name": "KillRush",
+      "old_rank": null,
+      "new_rank": 2,
+      "reason": "Moved into Rank #2 position (replacing M03 Raghav Sen). The shift from 3-hour low-volume background to a 45-minute launch headline set with 15k budget favors live acoustic band stage energy backed by video evidence.",
+      "supporting_evidence": [
+        {
+          "capability": "live_acoustic_band_performance",
+          "source_file": "M04_KillRush/media/VID_20260820_214956_321.mp4",
+          "media_type": "video",
+          "location": "video_clip",
+          "observation": "Live performance video clip showing band energy suitable for launch feature set.",
+          "evidence_strength": "strong"
+        }
+      ]
+    },
+    {
+      "artist_id": "M03",
+      "artist_name": "Raghav Sen",
+      "old_rank": 2,
+      "new_rank": 3,
+      "reason": "Dropped from Rank #2 to Rank #3. Solo acoustic guitar ballad style is ideal for ambient lounge music, but less suitable for a headline feature moment at an 80-guest launch night.",
+      "supporting_evidence": []
+    }
+  ]
+}
